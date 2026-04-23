@@ -10,6 +10,9 @@ If any required variable is missing or has the wrong type the process exits imme
 ```bash
 cp .env.example .env
 # Fill in the required values (see table below), then:
+npm install
+# Apply database migrations (creates tables on first run):
+npx prisma migrate dev
 npm run dev
 ```
 
